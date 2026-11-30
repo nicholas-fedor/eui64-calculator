@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/gofiber/utils/v2 to v2.6.6 by @renovate[bot] in [#1349](https://github.com/nicholas-fedor/eui64-calculator/pull/1349)
 - Update module github.com/valyala/fasthttp to v1.81.0 by @renovate[bot] in [#1347](https://github.com/nicholas-fedor/eui64-calculator/pull/1347)
 - Update sigstore/cosign-installer action to v4.1.4 by @renovate[bot] in [#1345](https://github.com/nicholas-fedor/eui64-calculator/pull/1345)
 - Update module github.com/gofiber/schema to v1.10.2 by @renovate[bot] in [#1343](https://github.com/nicholas-fedor/eui64-calculator/pull/1343)
