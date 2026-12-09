@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module golang.org/x/net to v0.64.0 by @renovate[bot] in [#1365](https://github.com/nicholas-fedor/eui64-calculator/pull/1365)
+- Update module github.com/gofiber/schema to v1.11.2 by @renovate[bot] in [#1362](https://github.com/nicholas-fedor/eui64-calculator/pull/1362)
 - Update go module directive to v1.27.5 by @renovate[bot] in [#1361](https://github.com/nicholas-fedor/eui64-calculator/pull/1361)
 - Update module github.com/valyala/fasthttp to v1.82.0 by @renovate[bot] in [#1359](https://github.com/nicholas-fedor/eui64-calculator/pull/1359)
 - Update module golang.org/x/crypto to v0.60.0 by @renovate[bot] in [#1357](https://github.com/nicholas-fedor/eui64-calculator/pull/1357)
