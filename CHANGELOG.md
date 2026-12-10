@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module golang.org/x/net to v0.65.0 by @renovate[bot] in [#1370](https://github.com/nicholas-fedor/eui64-calculator/pull/1370)
 - Update module golang.org/x/crypto to v0.61.0 by @renovate[bot] in [#1367](https://github.com/nicholas-fedor/eui64-calculator/pull/1367)
 - Update github/codeql-action digest to 8195958 by @renovate[bot] in [#1366](https://github.com/nicholas-fedor/eui64-calculator/pull/1366)
 - Update module golang.org/x/net to v0.64.0 by @renovate[bot] in [#1365](https://github.com/nicholas-fedor/eui64-calculator/pull/1365)
