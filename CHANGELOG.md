@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update github/codeql-action digest to 536ab0c by @renovate[bot] in [#1374](https://github.com/nicholas-fedor/eui64-calculator/pull/1374)
+- Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#1375](https://github.com/nicholas-fedor/eui64-calculator/pull/1375)
 - Update module github.com/valyala/fasthttp to v1.83.0 by @renovate[bot] in [#1372](https://github.com/nicholas-fedor/eui64-calculator/pull/1372)
 - Update module golang.org/x/net to v0.65.0 by @renovate[bot] in [#1370](https://github.com/nicholas-fedor/eui64-calculator/pull/1370)
 - Update module golang.org/x/crypto to v0.61.0 by @renovate[bot] in [#1367](https://github.com/nicholas-fedor/eui64-calculator/pull/1367)
