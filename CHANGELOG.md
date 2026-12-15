@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/klauspost/compress to v1.21.0 by @renovate[bot] in [#1377](https://github.com/nicholas-fedor/eui64-calculator/pull/1377)
 - Update github/codeql-action digest to 536ab0c by @renovate[bot] in [#1374](https://github.com/nicholas-fedor/eui64-calculator/pull/1374)
 - Update peter-evans/create-pull-request action to v8.1.4 by @renovate[bot] in [#1375](https://github.com/nicholas-fedor/eui64-calculator/pull/1375)
 - Update module github.com/valyala/fasthttp to v1.83.0 by @renovate[bot] in [#1372](https://github.com/nicholas-fedor/eui64-calculator/pull/1372)
