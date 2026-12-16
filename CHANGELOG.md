@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/gofiber/schema to v1.11.3 by @renovate[bot] in [#1382](https://github.com/nicholas-fedor/eui64-calculator/pull/1382)
 - Update module golang.org/x/crypto to v0.62.0 by @renovate[bot] in [#1381](https://github.com/nicholas-fedor/eui64-calculator/pull/1381)
 - Update module github.com/gofiber/fiber/v3 to v3.8.0 by @renovate[bot] in [#1378](https://github.com/nicholas-fedor/eui64-calculator/pull/1378)
 - Update module github.com/klauspost/compress to v1.21.0 by @renovate[bot] in [#1377](https://github.com/nicholas-fedor/eui64-calculator/pull/1377)
