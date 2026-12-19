@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update golangci/golangci-lint-action action to v10 by @renovate[bot] in [#1386](https://github.com/nicholas-fedor/eui64-calculator/pull/1386)
 - Update step-security/harden-runner action to v2.24.1 by @renovate[bot] in [#1384](https://github.com/nicholas-fedor/eui64-calculator/pull/1384)
 - Update module github.com/gofiber/schema to v1.11.3 by @renovate[bot] in [#1382](https://github.com/nicholas-fedor/eui64-calculator/pull/1382)
 - Update module golang.org/x/crypto to v0.62.0 by @renovate[bot] in [#1381](https://github.com/nicholas-fedor/eui64-calculator/pull/1381)
