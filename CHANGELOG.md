@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update nicholas-fedor/go-proxy-pull-action action to v1.1.53 by @renovate[bot] in [#1394](https://github.com/nicholas-fedor/eui64-calculator/pull/1394)
+- Update module github.com/gofiber/schema to v1.11.4 by @renovate[bot] in [#1393](https://github.com/nicholas-fedor/eui64-calculator/pull/1393)
 - Update securego/gosec action to v2.31.0 by @renovate[bot] in [#1391](https://github.com/nicholas-fedor/eui64-calculator/pull/1391)
 - Update module github.com/gofiber/utils/v2 to v2.6.7 by @renovate[bot] in [#1390](https://github.com/nicholas-fedor/eui64-calculator/pull/1390)
 - Update module github.com/valyala/fasthttp to v1.84.0 by @renovate[bot] in [#1388](https://github.com/nicholas-fedor/eui64-calculator/pull/1388)
