@@ -10,6 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#1396](https://github.com/nicholas-fedor/eui64-calculator/pull/1396)
+
+## [0.2.17] - 2026-12-22
+
+### Chores
+
 - Update nicholas-fedor/go-proxy-pull-action action to v1.1.53 by @renovate[bot] in [#1394](https://github.com/nicholas-fedor/eui64-calculator/pull/1394)
 - Update module github.com/gofiber/schema to v1.11.4 by @renovate[bot] in [#1393](https://github.com/nicholas-fedor/eui64-calculator/pull/1393)
 - Update securego/gosec action to v2.31.0 by @renovate[bot] in [#1391](https://github.com/nicholas-fedor/eui64-calculator/pull/1391)
@@ -1507,7 +1513,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.16...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.17...HEAD)
+- [0.2.17](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.16...v0.2.17)
 - [0.2.16](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.15...v0.2.16)
 - [0.2.15](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.14...v0.2.15)
 - [0.2.14](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.13...v0.2.14)
