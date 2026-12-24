@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update codecov/codecov-action action to v7.2.0 by @renovate[bot] in [#1398](https://github.com/nicholas-fedor/eui64-calculator/pull/1398)
 - Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#1396](https://github.com/nicholas-fedor/eui64-calculator/pull/1396)
 
 ## [0.2.17] - 2026-12-22
