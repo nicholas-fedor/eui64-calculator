@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#1402](https://github.com/nicholas-fedor/eui64-calculator/pull/1402)
 - Update module github.com/valyala/fasthttp to v1.85.0 by @renovate[bot] in [#1400](https://github.com/nicholas-fedor/eui64-calculator/pull/1400)
 - Update codecov/codecov-action action to v7.2.0 by @renovate[bot] in [#1398](https://github.com/nicholas-fedor/eui64-calculator/pull/1398)
 - Update nicholas-fedor/actionlint-action action to v1.0.20 by @renovate[bot] in [#1396](https://github.com/nicholas-fedor/eui64-calculator/pull/1396)
