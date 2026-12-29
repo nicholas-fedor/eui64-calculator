@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/gofiber/utils/v2 to v2.7.0 by @renovate[bot] in [#1404](https://github.com/nicholas-fedor/eui64-calculator/pull/1404)
 - Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#1402](https://github.com/nicholas-fedor/eui64-calculator/pull/1402)
 - Update module github.com/valyala/fasthttp to v1.85.0 by @renovate[bot] in [#1400](https://github.com/nicholas-fedor/eui64-calculator/pull/1400)
 - Update codecov/codecov-action action to v7.2.0 by @renovate[bot] in [#1398](https://github.com/nicholas-fedor/eui64-calculator/pull/1398)
