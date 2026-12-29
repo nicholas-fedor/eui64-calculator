@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#1407](https://github.com/nicholas-fedor/eui64-calculator/pull/1407)
+- Update module github.com/gofiber/schema to v1.11.5 by @renovate[bot] in [#1406](https://github.com/nicholas-fedor/eui64-calculator/pull/1406)
 - Update module github.com/gofiber/utils/v2 to v2.7.0 by @renovate[bot] in [#1404](https://github.com/nicholas-fedor/eui64-calculator/pull/1404)
 - Update nicholas-fedor/actionlint-action action to v1.0.21 by @renovate[bot] in [#1402](https://github.com/nicholas-fedor/eui64-calculator/pull/1402)
 - Update module github.com/valyala/fasthttp to v1.85.0 by @renovate[bot] in [#1400](https://github.com/nicholas-fedor/eui64-calculator/pull/1400)
