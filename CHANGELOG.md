@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Chores
 
+- Update module github.com/gofiber/schema to v1.11.6 by @renovate[bot] in [#1409](https://github.com/nicholas-fedor/eui64-calculator/pull/1409)
 - Update peter-evans/create-pull-request action to v8.1.5 by @renovate[bot] in [#1407](https://github.com/nicholas-fedor/eui64-calculator/pull/1407)
 - Update module github.com/gofiber/schema to v1.11.5 by @renovate[bot] in [#1406](https://github.com/nicholas-fedor/eui64-calculator/pull/1406)
 - Update module github.com/gofiber/utils/v2 to v2.7.0 by @renovate[bot] in [#1404](https://github.com/nicholas-fedor/eui64-calculator/pull/1404)
