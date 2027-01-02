@@ -12,6 +12,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Switch to install-cosign-action by @nicholas-fedor in [#1416](https://github.com/nicholas-fedor/eui64-calculator/pull/1416)
 
+### Chores
+
+- Update peter-evans/create-pull-request action to v8.1.7 by @renovate[bot] in [#1418](https://github.com/nicholas-fedor/eui64-calculator/pull/1418)
+
 ## [0.2.18] - 2027-01-02
 
 ### Chores
