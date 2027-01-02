@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Switch to install-cosign-action by @nicholas-fedor in [#1416](https://github.com/nicholas-fedor/eui64-calculator/pull/1416)
+
+## [0.2.18] - 2027-01-02
+
 ### Chores
 
 - Update copyright year to 2027 by @nicholas-fedor in [#1414](https://github.com/nicholas-fedor/eui64-calculator/pull/1414)
@@ -1522,7 +1528,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Compare Releases
 
-- [unreleased](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.17...HEAD)
+- [unreleased](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.18...HEAD)
+- [0.2.18](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.17...v0.2.18)
 - [0.2.17](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.16...v0.2.17)
 - [0.2.16](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.15...v0.2.16)
 - [0.2.15](https://github.com/nicholas-fedor/eui64-calculator/compare/v0.2.14...v0.2.15)
